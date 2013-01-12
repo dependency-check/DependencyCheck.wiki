@@ -14,9 +14,9 @@ Display Advanced Help (shows how to configure a proxy):
 
 `java -jar DependencyCheck-0.2.5.1.jar -ah`
 
-Scan a directory called 'lib' in an application called 'Sample':
+Scan a directory called 'lib' in an application called 'Sample' and writes the report in the current working directory:
 
-`java -jar DependencyCheck-0.2.5.1.jar -scan "/path/to/lib" -out . -app Sample`
+`java -jar DependencyCheck-0.2.5.1.jar -scan "/path/to/lib" -app Sample -out .`
 
 The above command will produce a file in the current working directory called DependencyCheck-Report.html.
 
