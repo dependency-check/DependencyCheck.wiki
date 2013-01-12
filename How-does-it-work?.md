@@ -10,3 +10,5 @@ Within the NVD CVE Data (schema can be found [here](http://nvd.nist.gov/schema/n
 These CPE entries are read like "cpe:/[Entry Type]:[Vendor]:[Product]:[Version]:[Revision]:...". This information is collected and stored in a [Lucene Index](http://lucene.apache.org/). We then use the Evidence collected and attempt to match an entry from the Lucene CPE Index. If found, the CPEAnalyzer will add an Identifier to the Dependency.
 
 Once we have an Identifier - the NvdCveAnalyzer will look-up the associated CVE entries from a local [H2 Database](http://www.h2database.com/html/main.html) that was created by DependencyCheck.
+
+Finally, a report is generated using Velocity Templates.
