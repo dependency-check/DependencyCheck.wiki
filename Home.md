@@ -4,6 +4,10 @@ Currently, DependencyCheck is currently a (java) command line tool that scans di
 
 DependencyCheck automatically updates itself using the [NVD Data Feeds](http://nvd.nist.gov/download.cfm) hosted by NIST.
 
+More information about DependencyCheck can be found here:
+* [[How does it work?]]
+* [Architecture Overview](Architecture)
+
 To use DependencyCheck you need to download the project from github and compile the project using Maven. Once compiled it can be run using the following commands (replaceing [version] with the current version):
 
 Display Help:
