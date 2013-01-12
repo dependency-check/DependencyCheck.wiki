@@ -1,4 +1,6 @@
-DependencyCheck works by collecting information about the files it scans (using Analyzers). The information collected is called Evidence; there are three types of evidence collected: vendor, product, and version. For instance the JarAnalyzer will collect information from the Manifest, pom.xml, and the package names within the JAR.
+DependencyCheck works by collecting information about the files it scans (using Analyzers). We currently do not utilize file hashes - I've found these to be unreliable because if the dependency was built from source the hash likely won't match.
+
+The information collected is called Evidence; there are three types of evidence collected: vendor, product, and version. For instance the JarAnalyzer will collect information from the Manifest, pom.xml, and the package names within the JAR.
 
 Within the NVD CVE Data (schema can be found [here](http://nvd.nist.gov/schema/nvd-cve-feed_2.0.xsd)) each CVE Entry has a list of vulnerable software:
 ```xml
