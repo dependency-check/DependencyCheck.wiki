@@ -1,1 +1,1 @@
-Information on this should be posted within a day or two.
+An analyzer is created by implementing the org.codesecure.dependencycheck.analyzer.Analyzer interface.
