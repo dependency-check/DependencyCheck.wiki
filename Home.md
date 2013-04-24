@@ -6,7 +6,7 @@ DependencyCheck automatically updates itself using the [NVD Data Feeds](http://n
 
 More information about DependencyCheck can be found here:
 * [[How does it work?]]
-* [Architecture Overview](Architecture)
+* [Architecture Overview](wiki/Architecture)
 * [[Making a new Analyzer]]
 
 To use DependencyCheck you need to download the project from github and compile the project using Maven. Once compiled it can be run using the following commands (replaceing [version] with the current version):
