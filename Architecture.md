@@ -4,7 +4,7 @@ Dependency-check is made up of four main components:
 * Analyzer: the core functionality of the application - analyzers process the dependencies adding information, if it can, to the Dependency object. The information added can be Evidence, Identifiers, or Vulnerabilities (discussed below).
 * Report Generator: generates reports about the dependencies identified by the Analyzers - reports are generated using Velocity Templates.
 
-Analysis happens seven phases (defined in org.codesecure.dependencycheck.analyze.AnalysisPhase).
+Analysis happens seven phases (defined in `org.owasp.dependencycheck.analyzer.AnalysisPhase`).
 * INITIAL - the initial analysis phase.
 * INFORMATION_COLLECTION - the main phase where an Analyzer populates the Evidence Collections within the Dependency.
 * PRE_IDENTIFIER_ANALYSIS - after all information has been collected, we may need to make changes.
