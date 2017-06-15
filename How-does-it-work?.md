@@ -17,3 +17,5 @@ These CPE entries are read "cpe:/[Entry Type]:[Vendor]:[Product]:[Version]:[Revi
 Once we have an Identifier - the NvdCveAnalyzer will look-up the associated CVE entries from a local [H2 Database](http://www.h2database.com/html/main.html) that was created by dependency-check.
 
 Finally, a report is generated using Velocity Templates.
+
+The page can be edited by others.
