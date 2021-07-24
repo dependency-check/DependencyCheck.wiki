@@ -26,7 +26,3 @@ Scan a directory called 'lib' in an application called 'Sample' and writes the r
 `java -jar dependency-check-[version].jar --scan "/path/to/lib" --app Sample --out .`
 
 The above command will produce a file in the current working directory called DependencyCheck-Report.html.
-
-If you have any questions or comments please contact me on the dependency-check mailing list:
-* Subscribe: [dependency-check+subscribe@googlegroups.com](mailto:dependency-check+subscribe@googlegroups.com)
-* Post: [dependency-check@googlegroups.com](dependency-check@googlegroups.com)
